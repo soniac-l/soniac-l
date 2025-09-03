@@ -1,0 +1,1 @@
+Hola, soy Sonia Cázares. Actualmente estudio Ingeniería en Tecnologías de Software y estoy tomando un curso para aprender GitHub. Me interesa desarrollar mis habilidades en programación y colaborar en proyectos que me permitan crecer y aprender.
